@@ -605,7 +605,7 @@ describe('remix codec', () => {
       });
       try {
         const link = encodeRemixUrl(app);
-        expect(link.startsWith('https://xayn0.github.io/pocketplay-os/#remix=')).toBe(true);
+        expect(link.startsWith('https://xayn0.github.io/MIQ/#remix=')).toBe(true);
         expect(link).not.toMatch(/localhost|127\.0\.0\.1/);
       } finally {
         Object.defineProperty(window, 'location', { configurable: true, value: real });

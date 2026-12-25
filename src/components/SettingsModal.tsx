@@ -129,7 +129,7 @@ export function SettingsModal({
       className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-black/70 p-0 sm:p-4"
       role="dialog"
       aria-modal="true"
-      aria-label="PocketPlay OS Settings"
+      aria-label="MIQ Settings"
     >
       <div
         data-testid="settings-modal"

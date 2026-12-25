@@ -56,7 +56,7 @@ export function renderToyHtml(bp: ToyBlueprint, c: ToyCustomization, slug = slug
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
 <meta name="theme-color" content="${safeColor(palette.bg, '#000000')}">
-<meta name="generator" content="PocketPlay OS builtin-smart">
+<meta name="generator" content="MIQ builtin-smart">
 <meta name="pp-blueprint" content="${blueprintMeta}">
 <title>${escHtml(c.title)}</title>
 <style>

@@ -1,7 +1,7 @@
 // Other apps share this origin (e.g. evobot-studio on xayn0.github.io), so only
 // caches carrying this prefix are ever cleaned up.
-const CACHE_PREFIX = 'pocketplay-os-';
-const CACHE_NAME = `${CACHE_PREFIX}v4`;
+const CACHE_PREFIX = 'miq-';
+const CACHE_NAME = `${CACHE_PREFIX}v5`;
 const APP_SHELL = ['./', './index.html', './manifest.webmanifest', './icon.svg'];
 
 self.addEventListener('install', (event) => {

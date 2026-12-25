@@ -1,6 +1,6 @@
 {
-  "name": "PocketPlay OS",
-  "short_name": "PocketPlay",
+  "name": "MIQ — Make It Quick",
+  "short_name": "MIQ",
   "description": "Build, customize and play small sandboxed web apps from a text prompt, offline by default.",
   "start_url": "./",
   "scope": "./",

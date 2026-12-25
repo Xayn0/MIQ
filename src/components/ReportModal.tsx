@@ -87,7 +87,7 @@ export function ReportModal({ app, onClose, onDeleteApp }: ReportModalProps) {
               <div className="space-y-1">
                 <h3 className="text-sm font-semibold">Report Recorded Locally</h3>
                 <p className="text-xs text-slate-400 leading-relaxed">
-                  PocketPlay OS runs locally on your device with zero cloud telemetry. Your report has been saved to your
+                  MIQ runs locally on your device with zero cloud telemetry. Your report has been saved to your
                   local audit log, and you can immediately remove this app below.
                 </p>
               </div>

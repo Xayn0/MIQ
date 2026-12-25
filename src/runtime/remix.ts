@@ -27,7 +27,7 @@ const OS_APP_FORMAT = 'pocketplay-os-app';
 const MAX_COMPRESSED_LENGTH = 500_000;
 const MAX_HTML_LENGTH = 400_000;
 /** Public share host used when the app runs from localhost or inside the native APK WebView. */
-const PUBLIC_SHARE_BASE_URL = 'https://xayn0.github.io/pocketplay-os/';
+const PUBLIC_SHARE_BASE_URL = 'https://xayn0.github.io/MIQ/';
 const MAX_VERSIONS = 50;
 
 const CATEGORIES: ToyCategory[] = ['game', 'physics', 'music', 'art', 'utility', 'ai-sim'];

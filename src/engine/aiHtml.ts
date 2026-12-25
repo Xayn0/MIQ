@@ -4,7 +4,7 @@ import { escHtml, safeColor } from './util';
 /** Helpers for documents written by a remote model rather than the built-in templates. */
 
 const GENERIC_TITLES = new Set([
-  'document', 'untitled', 'app', 'toy', 'mini app', 'mini-app', 'pocketplay', 'pocketplay os',
+  'document', 'untitled', 'app', 'toy', 'mini app', 'mini-app', 'pocketplay', 'pocketplay os', 'miq', 'make it quick',
   'html', 'index', 'dodge rush', 'custom app', 'new app',
 ]);
 
@@ -32,7 +32,7 @@ export function extractTitleFromHtml(html: string): string | undefined {
     .replace(/&gt;/gi, '>')
     .replace(/&quot;/gi, '"')
     .replace(/&#39;/gi, "'")
-    .replace(/\s+[—–|-]\s*PocketPlay.*$/i, '')
+    .replace(/\s+[—–|-]\s*(?:PocketPlay|MIQ|Make It Quick).*$/i, '')
     .replace(/\s+/g, ' ')
     .trim();
   if (!decoded || decoded.length < 2 || decoded.length > 36) return undefined;
@@ -83,7 +83,7 @@ export type HtmlOrigin = 'ai' | 'template' | 'custom';
  */
 export function describeHtmlOrigin(html: string): HtmlOrigin {
   if (isAiGeneratedHtml(html)) return 'ai';
-  if (/<meta\b[^>]*name=["']generator["'][^>]*content=["']PocketPlay OS builtin-smart["']/i.test(html)) return 'template';
+  if (/<meta\b[^>]*name=["']generator["'][^>]*content=["'](?:MIQ|PocketPlay OS) builtin-smart["']/i.test(html)) return 'template';
   return 'custom';
 }
 

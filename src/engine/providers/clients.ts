@@ -118,11 +118,11 @@ export async function callOpenRouter(cfg: ProviderConfig, system: string, req: P
   const referer =
     typeof location !== 'undefined' && location.origin && location.origin !== 'null'
       ? location.origin
-      : 'https://xayn0.github.io/pocketplay-os/';
+      : 'https://xayn0.github.io/MIQ/';
   const data = asObj(await postJson('openrouter', cfg.endpoint || DEFAULT_ENDPOINTS.openrouter, {
     Authorization: `Bearer ${cfg.apiKey}`,
     'HTTP-Referer': referer,
-    'X-Title': 'PocketPlay OS',
+    'X-Title': 'MIQ',
   }, {
     model: cfg.model || DEFAULT_MODELS.openrouter,
     max_tokens: MAX_OUTPUT_TOKENS,

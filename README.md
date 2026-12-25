@@ -1,13 +1,13 @@
-# PocketPlay OS
+# MIQ (Make It Quick)
 
 A browser "home screen" for small web apps that you describe in a sentence,
 then play, tweak, version and share, with every app isolated in a sandboxed
 iframe. Works offline by default; a language model is optional.
 
-[![CI](https://github.com/Xayn0/pocketplay-os/actions/workflows/ci.yml/badge.svg)](https://github.com/Xayn0/pocketplay-os/actions/workflows/ci.yml)
-[![Pages](https://github.com/Xayn0/pocketplay-os/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/Xayn0/pocketplay-os/actions/workflows/deploy-pages.yml)
+[![CI](https://github.com/Xayn0/MIQ/actions/workflows/ci.yml/badge.svg)](https://github.com/Xayn0/MIQ/actions/workflows/ci.yml)
+[![Pages](https://github.com/Xayn0/MIQ/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/Xayn0/MIQ/actions/workflows/deploy-pages.yml)
 
-**Live demo:** <https://xayn0.github.io/pocketplay-os/>
+**Live demo:** <https://xayn0.github.io/MIQ/>
 
 ![Home screen with starter apps and a template-built app](docs/screenshots/home.png)
 
@@ -151,7 +151,7 @@ docs/ARCHITECTURE.md
 
 `.github/workflows/build-apk.yml` wraps the same web build with Capacitor and
 publishes a debug-signed APK to the
-[`latest-apk` release](https://github.com/Xayn0/pocketplay-os/releases/tag/latest-apk)
+[`latest-apk` release](https://github.com/Xayn0/MIQ/releases/tag/latest-apk)
 for sideloading. To build it locally (JDK 21 and the Android SDK required):
 
 ```bash

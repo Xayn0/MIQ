@@ -1,6 +1,6 @@
 # Architecture
 
-PocketPlay OS is a client-only React app. There is no backend: apps, their
+MIQ (Make It Quick) is a client-only React app. There is no backend: apps, their
 versions and their saved data live in the browser, and every app runs in a
 sandboxed iframe. This document describes how the pieces fit together, with
 pointers to the code.
@@ -148,7 +148,7 @@ It is a quality and policy gate, not the security boundary:
 separate projects hosted on GitHub Pages. They open in a normal iframe,
 because they need same-origin features such as Web Workers (they fail inside
 an opaque-origin sandbox). They share the `https://xayn0.github.io` origin
-with PocketPlay anyway, so a sandbox would not isolate them from its storage.
+with MIQ anyway, so a sandbox would not isolate them from its storage.
 Only the three exact URLs are trusted, and only on built-in entries; imported
 apps cannot set `hostedUrl` or `isStarter`.
 

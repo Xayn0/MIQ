@@ -35,16 +35,16 @@ export function HomeHeader({
           {/* Left: Brand Identity */}
           <div className="flex items-center gap-2.5 min-w-0">
             <span className="inline-flex h-7 w-7 items-center justify-center rounded-lg bg-[#ff6d5a] text-white font-bold text-xs shrink-0">
-              P
+              M
             </span>
             <div className="flex items-center gap-1.5 min-w-0">
-              <span className="text-sm font-semibold tracking-tight truncate">PocketPlay</span>
+              <span className="text-sm font-semibold tracking-tight truncate">MIQ</span>
               <span
                 className={`px-1.5 py-0.5 rounded text-[10px] font-mono font-semibold border ${
                   isLight ? 'bg-slate-100 border-slate-200 text-slate-600' : 'bg-[#23252d] border-[#323542] text-slate-400'
                 }`}
               >
-                OS
+                Make It Quick
               </span>
             </div>
           </div>

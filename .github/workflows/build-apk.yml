@@ -79,12 +79,12 @@ jobs:
       - name: Collect APK
         run: |
           mkdir -p dist-apk
-          cp android/app/build/outputs/apk/debug/app-debug.apk dist-apk/PocketPlay-OS-debug.apk
+          cp android/app/build/outputs/apk/debug/app-debug.apk dist-apk/MIQ-debug.apk
 
       - uses: actions/upload-artifact@v4
         with:
-          name: PocketPlay-OS-debug-apk
-          path: dist-apk/PocketPlay-OS-debug.apk
+          name: MIQ-debug-apk
+          path: dist-apk/MIQ-debug.apk
 
   publish:
     needs: apk
@@ -99,7 +99,7 @@ jobs:
 
       - uses: actions/download-artifact@v4
         with:
-          name: PocketPlay-OS-debug-apk
+          name: MIQ-debug-apk
           path: dist-apk
 
       # `gh release edit --target` does not move an existing tag, so move it explicitly.
@@ -112,13 +112,13 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          NOTES="Debug build of PocketPlay OS from commit ${GITHUB_SHA}. Enable 'Install unknown apps' on your phone to sideload."
+          NOTES="Debug build of MIQ (Make It Quick) from commit ${GITHUB_SHA}. Enable 'Install unknown apps' on your phone to sideload."
           if gh release view latest-apk >/dev/null 2>&1; then
-            gh release upload latest-apk dist-apk/PocketPlay-OS-debug.apk --clobber
-            gh release edit latest-apk --notes "$NOTES"
+            gh release upload latest-apk dist-apk/MIQ-debug.apk --clobber
+            gh release edit latest-apk --title "MIQ — latest APK" --notes "$NOTES"
           else
-            gh release create latest-apk dist-apk/PocketPlay-OS-debug.apk \
-              --title "PocketPlay OS — latest APK" \
+            gh release create latest-apk dist-apk/MIQ-debug.apk \
+              --title "MIQ — latest APK" \
               --notes "$NOTES" \
               --verify-tag
           fi

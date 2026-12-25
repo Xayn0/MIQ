@@ -83,7 +83,7 @@ export function InspectorModal({ app, onClose, onNotify }: InspectorModalProps) 
       await navigator.clipboard.writeText(content);
       onNotify(`File downloads aren't available in the app, so ${filename} was copied to the clipboard instead.`);
     } catch {
-      onNotify(`Couldn't export ${filename} here. Open PocketPlay OS in a browser to download it.`);
+      onNotify(`Couldn't export ${filename} here. Open MIQ in a browser to download it.`);
     }
   };
 

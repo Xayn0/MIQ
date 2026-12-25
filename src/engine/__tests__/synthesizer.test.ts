@@ -772,7 +772,7 @@ describe('providers', () => {
       const [url, init] = orFetch.mock.calls[0];
       expect(url).toBe('https://openrouter.ai/api/v1/chat/completions');
       expect(init.headers['Authorization']).toBe('Bearer sk-or-v1-test');
-      expect(init.headers['X-Title']).toBe('PocketPlay OS');
+      expect(init.headers['X-Title']).toBe('MIQ');
       expect(init.headers['HTTP-Referer']).toBeTruthy();
       expect(JSON.parse(init.body).model).toBe('qwen/qwen3-coder:free');
       expect(latestHtml(app)).toContain('<main>OR</main>');

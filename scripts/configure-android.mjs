@@ -10,7 +10,7 @@ const androidDir = join(root, 'android');
 const resDir = join(androidDir, 'app/src/main/res');
 const manifestPath = join(androidDir, 'app/src/main/AndroidManifest.xml');
 
-const APP_NAME = 'PocketPlay OS';
+const APP_NAME = 'MIQ';
 const DARK = '#090d1a';
 
 // Permissions that must never ship in this app.

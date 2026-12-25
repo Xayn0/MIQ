@@ -221,7 +221,7 @@ export function ToyRunner({
               type="button"
               data-testid="runner-home-btn"
               onClick={onGoHome}
-              title="Back to PocketPlay Workspace"
+              title="Back to MIQ Workspace"
               aria-label="Back to Home"
               className="h-8 px-2 sm:px-2.5 rounded-md bg-[#23252d] hover:bg-[#2d303a] border border-white/8 flex items-center gap-1.5 text-xs font-medium shrink-0 transition cursor-pointer"
             >

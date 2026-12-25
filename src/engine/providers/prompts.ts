@@ -25,7 +25,7 @@ export function buildSkillSystemPrompt(
     .map((k) => `${k}: ${capabilities[k] ? 'allowed' : 'not needed'}`)
     .join(', ');
   return [
-    'You are the PocketPlay OS toy synthesizer. You write one complete, playable, self-contained HTML5 mini-app for a phone screen.',
+    'You are the MIQ (Make It Quick) mini-app synthesizer. You write one complete, playable, self-contained HTML5 mini-app for a phone screen.',
     '',
     '## Output format',
     'Reply with ONLY the HTML document, starting with <!DOCTYPE html> and ending with </html>. No markdown fences, no commentary.',
@@ -75,7 +75,7 @@ export function buildCompactPollinationsPrompt(
 ): string {
   const p = customization.palette;
   const parts = [
-    'PocketPlay OS mobile HTML5 mini-app builder.',
+    'MIQ (Make It Quick) mobile HTML5 mini-app builder.',
     'HARD LIMIT: keep ENTIRE reply under 2800 characters (~900 tokens) so it ALWAYS finishes with </html>.',
     'Single-line CSS, clean dark SaaS UI, concise short JS names, zero comments, zero blank lines, no markdown fences, no external URLs, no eval().',
     `Include <title>${customization.title}</title>, mobile viewport meta, touch-action:manipulation, CSS vars --pp-primary:${p.primary};--pp-secondary:${p.secondary};--pp-bg:${p.bg};--pp-surface:${p.surface};--pp-text:${p.text}, layout-${customization.buttonLayout}.`,
@@ -104,7 +104,7 @@ export function extractHtmlFromModelOutput(text: string): string {
 export function userMessage(req: ProviderRequest): string {
   if (req.repairFeedback) {
     return [
-      'Your previous HTML output failed PocketPlay sandbox verification with these exact error(s):',
+      'Your previous HTML output failed MIQ sandbox verification with these exact error(s):',
       ...req.repairFeedback.errors.map((e) => `- ${e}`),
       '',
       'Fix ONLY those violations while keeping the full interactive toy intact. Never use localStorage, sessionStorage, eval, new Function, window.top, window.parent, document.cookie, or external <script src> tags. Output ONLY the repaired complete HTML document starting with <!DOCTYPE html> and ending with </html>.',

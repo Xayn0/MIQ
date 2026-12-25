@@ -122,7 +122,7 @@ describe('PocketPlay OS Starter Toys', () => {
     expect(isTrustedHostedStudioUrl('https://evil.example/app/')).toBe(false);
     // Only the exact studio URLs, not any page on the shared github.io origin.
     expect(isTrustedHostedStudioUrl('https://xayn0.github.io/some-other-repo/')).toBe(false);
-    expect(isTrustedHostedStudioUrl('https://xayn0.github.io/mujoco-rl-3d/../pocketplay-os/')).toBe(false);
+    expect(isTrustedHostedStudioUrl('https://xayn0.github.io/mujoco-rl-3d/../MIQ/')).toBe(false);
     expect(isTrustedHostedStudioUrl('https://xayn0.github.io/mujoco-rl-3d/?next=//evil.example')).toBe(false);
     expect(isTrustedHostedStudioApp({ ...studios[0], isStarter: false })).toBe(false);
   });
